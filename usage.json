@@ -1,10 +1,10 @@
 {
-  "weekly_used_percent": 11,
-  "weekly_left_percent": 89,
+  "weekly_used_percent": 12,
+  "weekly_left_percent": 88,
   "weekly_resets_at": "2027-01-01T19:55:00+09:00",
   "weekly_resets_epoch": 1798800900,
   "extra_used_percent": 5,
   "extra_left_percent": 95,
   "extra_tokens_left_billions": 13.0,
-  "updated_at": "2026-12-28T08:28:50+09:00"
+  "updated_at": "2026-12-28T08:43:50+09:00"
 }
